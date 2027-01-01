@@ -110,24 +110,6 @@ Through this project, I learned:
 - How Stack and Queue operations work.
 - How to organize multiple data structures in a single C++ source file.
 
-## 🎤 Interview Explanation
-
-**Project Name: Genericized Data Structure Library (GDSL)**
-
-"I developed a Genericized Data Structure Library using C++ Templates.
-
-In this project, I implemented six data structures: Singly Linked List, Singly Circular Linked List, Doubly Linked List, Doubly Circular Linked List, Stack and Queue.
-
-I used C++ Templates to make these data structures generic, which means they can work with different data types without writing separate code for each type.
-
-I created two node structures, Snode and Dnode, to manage the linked list operations.
-
-I also used dynamic memory allocation with new and delete.
-
-All six data structure implementations are organized in a single C++ source file, along with the main function.
-
-This project helped me understand generic programming, pointers, linked lists and memory management in C++."
-
 ## 👩‍💻 Author
 
 **Manisha Tathod**
